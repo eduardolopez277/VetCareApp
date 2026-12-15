@@ -55,6 +55,10 @@ public class FormularioController {
             mostrarError("El nombre de la mascota es obligatorio.");
             return;
         }
+        if (txtNombre.getText().trim().length() < 2) {
+            mostrarError("El nombre de la mascota debe tener al menos 2 caracteres.");
+            return;
+        }
         if (cmbTipo.getValue() == null) {
             mostrarError("Debe seleccionar una especie (PERRO o GATO).");
             return;
