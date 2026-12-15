@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="cl.duoc.vetcare.controller.MainController" prefWidth="820" prefHeight="520">
+    <top>
+        <VBox spacing="10" style="-fx-background-color: #2c3e50;">
+            <padding><Insets top="15" right="20" bottom="15" left="20"/></padding>
+            <Label text="VetCare - Gestión Clínica Veterinaria" style="-fx-text-fill: white; -fx-font-size: 20px; -fx-font-weight: bold;"/>
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <TextField fx:id="txtBuscar" promptText="Buscar por nombre, tipo o dueño en tiempo real..." prefWidth="350"/>
+                <Button text="Nuevo Paciente" onAction="#handleNuevo" style="-fx-background-color: #27ae60; -fx-text-fill: white;"/>
+                <Button text="Editar Seleccionado" onAction="#handleEditar" style="-fx-background-color: #2980b9; -fx-text-fill: white;"/>
+                <Button text="Eliminar" onAction="#handleEliminar" style="-fx-background-color: #c0392b; -fx-text-fill: white;"/>
+                <Button text="Ver Protocolo" onAction="#handleVerProtocolo" style="-fx-background-color: #8e44ad; -fx-text-fill: white;"/>
+            </HBox>
+        </VBox>
+    </top>
+
+    <center>
+        <TableView fx:id="tablaMascotas">
+            <columns>
+                <TableColumn fx:id="colId" text="ID" prefWidth="50"/>
+                <TableColumn fx:id="colNombre" text="Nombre" prefWidth="120"/>
+                <TableColumn fx:id="colTipo" text="Especie" prefWidth="90"/>
+                <TableColumn fx:id="colDetalle" text="Raza / Estilo" prefWidth="160"/>
+                <TableColumn fx:id="colEdad" text="Edad" prefWidth="60"/>
+                <TableColumn fx:id="colPeso" text="Peso (kg)" prefWidth="80"/>
+                <TableColumn fx:id="colDueno" text="Dueño" prefWidth="150"/>
+                <TableColumn fx:id="colCosto" text="Consulta ($)" prefWidth="100"/>
+            </columns>
+        </TableView>
+    </center>
+
+    <bottom>
+        <HBox spacing="20" style="-fx-background-color: #ecf0f1;">
+            <padding><Insets top="10" right="20" bottom="10" left="20"/></padding>
+            <Label fx:id="lblEstado" text="Listo."/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Label fx:id="lblTotalIngresos" text="Total Estimado: $0" style="-fx-font-weight: bold;"/>
+        </HBox>
+    </bottom>
+</BorderPane>

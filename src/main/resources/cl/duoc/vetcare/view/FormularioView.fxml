@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="cl.duoc.vetcare.controller.FormularioController" spacing="12" prefWidth="400">
+    <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+    <Label fx:id="lblTitulo" text="Registro de Mascota" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+    <Label text="Nombre de la Mascota:"/>
+    <TextField fx:id="txtNombre" promptText="Ej: Toby"/>
+
+    <Label text="Especie:"/>
+    <ComboBox fx:id="cmbTipo" prefWidth="360"/>
+
+    <Label fx:id="lblDetalle" text="Raza / Estilo de vida:"/>
+    <TextField fx:id="txtDetalle" promptText="Ej: Labrador / Indoor"/>
+
+    <HBox spacing="10">
+        <VBox spacing="5" HBox.hgrow="ALWAYS">
+            <Label text="Edad (años):"/>
+            <TextField fx:id="txtEdad" promptText="Ej: 3"/>
+        </VBox>
+        <VBox spacing="5" HBox.hgrow="ALWAYS">
+            <Label text="Peso (kg):"/>
+            <TextField fx:id="txtPeso" promptText="Ej: 12.5"/>
+        </VBox>
+    </HBox>
+
+    <Label text="Dueño Responsable:"/>
+    <ComboBox fx:id="cmbDueno" prefWidth="360"/>
+
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+        <Button text="Cancelar" onAction="#handleCancelar"/>
+        <Button text="Guardar" onAction="#handleGuardar" style="-fx-background-color: #27ae60; -fx-text-fill: white;"/>
+    </HBox>
+</VBox>
