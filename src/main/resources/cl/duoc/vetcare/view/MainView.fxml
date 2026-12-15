@@ -37,7 +37,7 @@
     <bottom>
         <HBox spacing="20" style="-fx-background-color: #ecf0f1;">
             <padding><Insets top="10" right="20" bottom="10" left="20"/></padding>
-            <Label fx:id="lblEstado" text="Listo."/>
+            <Label fx:id="lblEstado" text="Sistema VetCare operativo."/>
             <Region HBox.hgrow="ALWAYS"/>
             <Label fx:id="lblTotalIngresos" text="Total Estimado: $0" style="-fx-font-weight: bold;"/>
         </HBox>
